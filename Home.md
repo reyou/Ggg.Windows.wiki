@@ -1,3 +1,7 @@
+### Kill a process using Taskkill
+```
+$ taskkill /F /PID 1392
+```
 ***
 ### System Requirements
 ![](https://i.imgur.com/ZOmHMe8.png)
