@@ -14,6 +14,13 @@ MKLINK [[/D] | [/H] | [/J]] Link Target
                 refers to.
 ```
 
+* Title:	windows - View a list of symbolic links on system? - Super User
+  * Url:	https://superuser.com/questions/496092/view-a-list-of-symbolic-links-on-system
+
+````
+$ dir /AL /S C:\
+````
+
 Create a file symbolic link so that typing pad.exe will allow you to launch notepad.exe.
 
 ```
