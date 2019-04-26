@@ -1,3 +1,64 @@
+### mklink
+
+```
+Creates a symbolic link.
+
+MKLINK [[/D] | [/H] | [/J]] Link Target
+
+        /D      Creates a directory symbolic link.  Default is a file
+                symbolic link.
+        /H      Creates a hard link instead of a symbolic link.
+        /J      Creates a Directory Junction.
+        Link    Specifies the new symbolic link name.
+        Target  Specifies the path (relative or absolute) that the new link
+                refers to.
+```
+
+Create a file symbolic link so that typing pad.exe will allow you to launch notepad.exe.
+
+```
+$ mklink pad.exe notepad.exe
+```
+
+The /H option will create a hard link rather than a symbolic link. 
+The difference between a hard link and a standard symbolic link is that instead of 
+working like a shortcut, a hard link is more like renaming the file. 
+make the operating system treat pad.exe as if it were actually notepad.exe.
+
+```
+$ mklink /H pad.exe notepad.exe
+```
+
+Using the /D option will create a symbolic link to a folder.
+Create a symbolic link called fruit that points directly to the folder oranges.
+
+```
+$ mklink /D c:\fruit c:\apples\bananas\oranges
+```
+
+The /J option will create a hard link to a folder. 
+This is also called a directory junction (a.k.a. junction point) and instead of working like a 
+shortcut to a folder, a hard link works more like a regular folder. 
+Will make the operating system work with the long directory 
+structure c:\apples\bananas\oranges just as if it were a single directory named c:\fruit.
+
+
+```
+$ mklink /J c:\fruit c:\apples\bananas\oranges
+```
+
+
+
+
+
+
+
+
+
+
+***
+
+
 ### Kill a process using Taskkill
 ```
 $ taskkill /F /PID 1392
