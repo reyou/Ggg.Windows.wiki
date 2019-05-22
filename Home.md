@@ -1,3 +1,17 @@
+### How to Check Open TCP/IP Ports in Windows
+Url:	https://www.howtogeek.com/howto/28609/how-can-i-tell-what-is-listening-on-a-tcpip-port-in-windows/
+
+```
+$ netstat -aon
+
+TCP    127.0.0.1:53           0.0.0.0:0              LISTENING       14452
+TCP    127.0.0.1:843          0.0.0.0:0              LISTENING       14324
+TCP    127.0.0.1:1527         0.0.0.0:0              LISTENING       18088
+```
+```
+$ taskkill /F /PID 18088
+```
+
 ### mklink
 
 ```
@@ -54,17 +68,7 @@ structure c:\apples\bananas\oranges just as if it were a single directory named 
 $ mklink /J c:\fruit c:\apples\bananas\oranges
 ```
 
-
-
-
-
-
-
-
-
-
 ***
-
 
 ### Kill a process using Taskkill
 ```
