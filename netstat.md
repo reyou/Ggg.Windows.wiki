@@ -1,5 +1,6 @@
 ```
 $ netstat -aon
+$ taskkill /F /PID 18088
 ```
 ```
 NETSTAT [-a] [-b] [-e] [-f] [-n] [-o] [-p proto] [-r] [-s] [-x] [-t] [interval]
