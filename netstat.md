@@ -1,3 +1,6 @@
+### Intro
+netstat is a command-line network utility tool that **displays network connections** for the Transmission Control Protocol (TCP), routing tables, and a number of network interface and network protocol statistics. 
+
 ```
 $ netstat -aon
 $ taskkill /F /PID 18088
