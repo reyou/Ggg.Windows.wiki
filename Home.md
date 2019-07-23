@@ -55,6 +55,7 @@ Create a symbolic link called fruit that points directly to the folder oranges.
 
 ```
 $ mklink /D c:\fruit c:\apples\bananas\oranges
+$ RMDIR c:\fruit #(this will not delete directory contents)
 ```
 
 The /J option will create a hard link to a folder. 
@@ -66,6 +67,7 @@ structure c:\apples\bananas\oranges just as if it were a single directory named 
 
 ```
 $ mklink /J c:\fruit c:\apples\bananas\oranges
+$ RMDIR c:\fruit #(this will not delete directory contents)
 ```
 
 ***
