@@ -1,3 +1,12 @@
+### Make Google Chrome Show HTTP and WWW Again in Address Bar
+
+```
+chrome://flags/#omnibox-ui-hide-steady-state-url-scheme-and-subdomains
+```
+
+Set the option named **Omnibox UI Hide Steady-State URL Scheme** and Trivial Subdomains. Set it to Disabled.
+
+
 ### How to Check Open TCP/IP Ports in Windows
 Url:	https://www.howtogeek.com/howto/28609/how-can-i-tell-what-is-listening-on-a-tcpip-port-in-windows/
 
